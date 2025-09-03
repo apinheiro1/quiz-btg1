@@ -1,0 +1,6 @@
+export interface Questoes {
+  pergunta: string;
+  alternativa: string[];
+  resposta: number;
+  selecao?: number;
+}
